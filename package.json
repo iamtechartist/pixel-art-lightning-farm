@@ -1,0 +1,36 @@
+{
+  "name": "pixel-art-lightning-farm",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lightning Farm: a 3D diorama drawn as pixel art, live, in three.js. A low-resolution render, outlines from depth and normals, a small glow and a 48-colour palette with ordered dither. Source, the model and the Blender script that builds it.",
+  "type": "module",
+  "author": "Techartist",
+  "license": "MIT",
+  "homepage": "https://iamtechartist.com/pixel-art-lightning-farm/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamtechartist/pixel-art-lightning-farm.git"
+  },
+  "keywords": [
+    "threejs",
+    "pixel-art",
+    "webgl",
+    "shaders",
+    "post-processing",
+    "dithering",
+    "diorama",
+    "blender",
+    "real-time"
+  ],
+  "scripts": {
+    "dev": "vite --port 5230 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5230 --strictPort"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.1"
+  }
+}

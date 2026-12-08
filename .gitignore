@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.claude/
+.DS_Store
+*.mp4
+*.mov
+*.webm
+# the demo film and the window-size checks run on a private capture rig on the author's machine
+tools/
+demo/
+# working pictures and Blender's leftovers
+concepts/
+preview-*.png
+art_src/props/
+art_src/preview*.png
+art_src/palette.*
+art_src/build.log
+art_src/*.blend
+art_src/*.blend1
